@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solusi Trouble Komputer</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f2f5f9;color:#1c2733;line-height:1.6}
+header{background:#14477d;color:#fff;padding:32px 16px;text-align:center}
+main{max-width:720px;margin:auto;padding:16px}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #bbc6d3;border-radius:8px}
+details{background:#fff;border-radius:8px;padding:14px 16px;margin-top:12px;box-shadow:0 1px 3px #0002}
+summary{cursor:pointer;font-weight:600}
+footer{text-align:center;padding:24px;font-size:14px;color:#5b6777}
+</style>
+</head>
+<body>
+<header><h1>Solusi Trouble Komputer</h1><p>Panduan singkat untuk masalah yang sering terjadi (Windows)</p></header>
+<main>
+<input id="cari" placeholder="Cari masalah, misalnya: internet" aria-label="Cari masalah">
+<details><summary>Komputer lemot</summary><ol><li>Restart komputer.</li><li>Buka Task Manager (Ctrl+Shift+Esc), lihat aplikasi yang memakan banyak CPU atau Memory.</li><li>Matikan aplikasi yang tidak perlu di tab Startup apps.</li><li>Sisakan ruang kosong di drive C: lewat Settings > System > Storage.</li></ol></details>
+<details><summary>Tidak bisa konek internet</summary><ol><li>Pastikan Wi-Fi aktif dan mode pesawat mati.</li><li>Restart modem/router, tunggu 1-2 menit.</li><li>Coba perangkat lain di jaringan yang sama. Kalau sama-sama gagal, hubungi penyedia internet.</li><li>Jalankan troubleshooter jaringan dari Settings.</li></ol></details>
+<details><summary>Tidak ada suara</summary><ol><li>Cek volume dan pastikan tidak di-mute.</li><li>Pilih perangkat output yang benar lewat ikon speaker.</li><li>Cabut lalu pasang lagi headset atau speaker.</li><li>Update atau pasang ulang driver audio di Device Manager.</li></ol></details>
+<details><summary>Komputer tidak mau menyala</summary><ol><li>Cek kabel power dan stopkontak.</li><li>Laptop: isi daya minimal 30 menit, lalu coba lagi.</li><li>Lepas semua perangkat USB, lalu nyalakan.</li><li>Kalau ada bau gosong atau baterai menggembung, jangan dinyalakan. Bawa ke teknisi.</li></ol></details>
+<details><summary>Muncul layar biru (BSOD)</summary><ol><li>Catat kode error yang tampil.</li><li>Restart, lalu jalankan Windows Update.</li><li>Lepas perangkat atau hapus program yang baru dipasang.</li><li>Kalau sering berulang, amankan data penting dan bawa ke teknisi.</li></ol></details>
+<details><summary>Printer tidak mau mencetak</summary><ol><li>Pastikan printer menyala dan kabel atau Wi-Fi tersambung.</li><li>Cek kertas dan tinta.</li><li>Hapus antrean cetak yang macet, lalu restart printer dan komputer.</li><li>Pasang ulang driver dari situs resmi merek printer.</li></ol></details>
+<p id="kosong" hidden>Masalah belum ada di daftar.</p>
+</main>
+<footer>Masih bermasalah? Hubungi teknisi terpercaya.</footer>
+<script>
+const d=[...document.querySelectorAll('details')];
+document.getElementById('cari').oninput=e=>{
+  const q=e.target.value.toLowerCase();
+  d.forEach(x=>x.hidden=!x.textContent.toLowerCase().includes(q));
+  document.getElementById('kosong').hidden=d.some(x=>!x.hidden);
+};
+</script>
+</body>
+</html>
