@@ -1,50 +1,79 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solusi Trouble Komputer</title>
-<style>
-body{font-family:system-ui,sans-serif;margin:0;background:#f2f5f9;color:#1c2733;line-height:1.6}
-header{background:#14477d;color:#fff;padding:32px 16px;text-align:center}
-main{max-width:720px;margin:auto;padding:16px}
-input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #bbc6d3;border-radius:8px}
-details{background:#fff;border-radius:8px;padding:14px 16px;margin-top:12px;box-shadow:0 1px 3px #0002}
-summary{cursor:pointer;font-weight:600}
-footer{text-align:center;padding:24px;font-size:14px;color:#5b6777}
-</style>
-</head>
-<body>
-<header><h1>Solusi Trouble Komputer</h1><p>Panduan singkat untuk masalah yang sering terjadi (Windows)</p></header>
-<main>
-<input id="cari" placeholder="Cari masalah, misalnya: internet" aria-label="Cari masalah">
-<details><summary>Komputer lemot</summary><ol><li>Restart komputer.</li><li>Buka Task Manager (Ctrl+Shift+Esc), lihat aplikasi yang memakan banyak CPU atau Memory.</li><li>Matikan aplikasi yang tidak perlu di tab Startup apps.</li><li>Sisakan ruang kosong di drive C: lewat Settings > System > Storage.</li></ol></details>
-<details><summary>Tidak bisa konek internet</summary><ol><li>Pastikan Wi-Fi aktif dan mode pesawat mati.</li><li>Restart modem/router, tunggu 1-2 menit.</li><li>Coba perangkat lain di jaringan yang sama. Kalau sama-sama gagal, hubungi penyedia internet.</li><li>Jalankan troubleshooter jaringan dari Settings.</li></ol></details>
-<details><summary>Tidak ada suara</summary><ol><li>Cek volume dan pastikan tidak di-mute.</li><li>Pilih perangkat output yang benar lewat ikon speaker.</li><li>Cabut lalu pasang lagi headset atau speaker.</li><li>Update atau pasang ulang driver audio di Device Manager.</li></ol></details>
-<details><summary>Komputer tidak mau menyala</summary><ol><li>Cek kabel power dan stopkontak.</li><li>Laptop: isi daya minimal 30 menit, lalu coba lagi.</li><li>Lepas semua perangkat USB, lalu nyalakan.</li><li>Kalau ada bau gosong atau baterai menggembung, jangan dinyalakan. Bawa ke teknisi.</li></ol></details>
-<details><summary>Muncul layar biru (BSOD)</summary><ol><li>Catat kode error yang tampil.</li><li>Restart, lalu jalankan Windows Update.</li><li>Lepas perangkat atau hapus program yang baru dipasang.</li><li>Kalau sering berulang, amankan data penting dan bawa ke teknisi.</li></ol></details>
-<details><summary>Printer tidak mau mencetak</summary><ol><li>Pastikan printer menyala dan kabel atau Wi-Fi tersambung.</li><li>Cek kertas dan tinta.</li><li>Hapus antrean cetak yang macet, lalu restart printer dan komputer.</li><li>Pasang ulang driver dari situs resmi merek printer.</li></ol></details>
-<details><summary>Hardware: PSU (power supply) mati</summary><ol><li>Gejala: tidak ada lampu, kipas, atau suara sama sekali.</li><li>Cek stopkontak, kabel power, dan saklar di belakang PSU.</li><li>Coba kabel power dan stopkontak lain.</li><li>Jangan membuka kotak PSU karena bisa menyetrum. Minta teknisi mengetes atau menggantinya.</li></ol></details>
-<details><summary>Hardware: menyala tapi layar hitam</summary><ol><li>Pastikan monitor menyala dan kabel HDMI/VGA terpasang erat.</li><li>Coba monitor atau kabel lain.</li><li>PC: matikan, cabut listrik, lalu pasang ulang RAM.</li><li>Kalau ada bunyi beep, catat polanya dan cocokkan dengan buku panduan motherboard.</li></ol></details>
-<details><summary>Hardware: RAM bermasalah</summary><ol><li>Gejala: sering restart, layar biru, atau bunyi beep.</li><li>Jalankan Windows Memory Diagnostic.</li><li>PC: matikan dan cabut listrik, lalu pasang keping RAM satu per satu untuk mencari yang rusak.</li></ol></details>
-<details><summary>Hardware: hardisk atau SSD tidak terbaca</summary><ol><li>Gejala: muncul No bootable device, file rusak, atau bunyi klik dari hardisk.</li><li>Segera cadangkan data penting kalau masih bisa dibuka.</li><li>Cek apakah drive terdeteksi di BIOS.</li><li>Kalau hardisk berbunyi klik, matikan dan bawa ke ahli pemulihan data.</li></ol></details>
-<details><summary>Hardware: komputer panas dan mati sendiri</summary><ol><li>Pastikan kipas berputar dan lubang udara tidak tertutup.</li><li>Bersihkan debu dalam keadaan mati dan listrik dicabut.</li><li>Jangan pakai laptop di atas kasur atau bantal.</li><li>Kalau masih panas, minta teknisi mengganti thermal paste.</li></ol></details>
-<details><summary>Hardware: keyboard, mouse, atau USB mati</summary><ol><li>Pindahkan ke port USB lain.</li><li>Coba perangkat itu di komputer lain.</li><li>Nirkabel: ganti atau isi ulang baterai.</li><li>Update driver lewat Device Manager.</li></ol></details>
-<details><summary>Windows Update gagal</summary><ol><li>Restart komputer, lalu coba update lagi.</li><li>Pastikan drive C: punya cukup ruang kosong.</li><li>Jalankan troubleshooter Windows Update dari Settings.</li><li>Catat kode error dan cari di situs bantuan Microsoft.</li></ol></details>
-<details><summary>Komputer kena virus atau iklan muncul terus</summary><ol><li>Putuskan internet sementara.</li><li>Jalankan Full scan di Windows Security.</li><li>Hapus aplikasi dan ekstensi browser yang tidak dikenal.</li><li>Dari perangkat lain yang aman, ganti kata sandi akun penting.</li></ol></details>
-<details><summary>Aplikasi tidak bisa dibuka atau Not Responding</summary><ol><li>Tutup lewat Task Manager, lalu buka lagi.</li><li>Restart komputer.</li><li>Update aplikasinya.</li><li>Kalau masih gagal, hapus lalu pasang ulang dari sumber resmi.</li></ol></details>
-<details><summary>Penyimpanan C: penuh</summary><ol><li>Buka Settings > System > Storage.</li><li>Kosongkan Recycle Bin dan hapus file sementara.</li><li>Uninstall aplikasi yang tidak dipakai.</li><li>Pindahkan foto dan video ke drive lain.</li></ol></details>
-<details><summary>Bluetooth tidak bisa tersambung</summary><ol><li>Matikan lalu nyalakan lagi Bluetooth.</li><li>Pastikan perangkat terisi daya dan dalam mode pairing.</li><li>Hapus perangkat dari daftar, lalu pasangkan ulang.</li><li>Update driver Bluetooth di Device Manager.</li></ol></details>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solusi Trouble Komputer</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#f6f8fc;color:#0f1b2d;line-height:1.6}
+nav{position:sticky;top:0;z-index:2;background:#0b1530ee;color:#fff;backdrop-filter:blur(8px)}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav a{color:#c7d2fe;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{background:radial-gradient(circle at 80% 0,#3b5bfd55,transparent 55%),linear-gradient(135deg,#0b1530,#172554);color:#fff;text-align:center;padding:72px 0 84px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0 0 12px}
+.hero p{color:#c7d2fe;margin:0 auto 28px;max-width:520px}
+#cari{width:100%;max-width:560px;padding:16px 22px;font-size:16px;border:0;border-radius:999px;box-shadow:0 10px 30px #0006}
+.filter{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:28px 0}
+button{border:1px solid #d5dcea;background:#fff;padding:9px 20px;border-radius:999px;cursor:pointer;font:inherit}
+button.on{background:#2f54eb;border-color:#2f54eb;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.card{background:#fff;border:1px solid #e3e8f2;border-radius:16px;padding:18px;transition:.2s}
+.card:hover{box-shadow:0 12px 28px #1e3a8a1f;transform:translateY(-2px)}
+summary{display:flex;gap:14px;align-items:center;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.ic{font-size:24px;width:48px;height:48px;flex:none;display:grid;place-items:center;background:#eef2ff;border-radius:12px}
+summary b{display:block;line-height:1.3}small{color:#64748b}
+ol{padding-left:20px;margin:14px 0 0;font-size:15px}li{margin-bottom:6px}
+.tips{background:#fff;border:1px solid #e3e8f2;border-radius:16px;padding:24px;margin:40px 0}
+footer{background:#0b1530;color:#94a3b8;text-align:center;padding:28px 20px;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:520px){nav a{margin-left:12px}}
+
+:root{color-scheme:dark}
+body{background:#0a0f1c;color:#e5e9f2}
+nav{background:#0a0f1ce6;border-bottom:1px solid #1e2a44}
+.hero{background:radial-gradient(circle at 50% -20%,#2563eb40,transparent 60%),#0a0f1c;border-bottom:1px solid #1e2a44}
+.hero p{color:#94a3b8}
+#cari{background:#111a2e;color:#e5e9f2;border:1px solid #2b3a5c;box-shadow:none}
+#cari:focus{outline:2px solid #3b82f6}
+button{background:transparent;color:#cbd5e1;border-color:#2b3a5c;border-radius:8px}
+button:hover{border-color:#3b82f6}
+button.on{background:#2563eb;border-color:#2563eb;color:#fff}
+.card,.tips{background:#111a2e;border-color:#1e2a44}
+.card:hover{border-color:#3b82f6;box-shadow:0 12px 28px #0008}
+.ic{background:#172554}
+small{color:#8695ad}
+footer{background:#070b14;border-top:1px solid #1e2a44}
+</style></head><body>
+<nav><div class="wrap"><b>🛠️ TroubleKomputer</b><span><a href="#solusi">Solusi</a><a href="#tips">Tips</a></span></div></nav>
+<header class="hero"><div class="wrap"><h1>Komputer bermasalah?<br>Temukan solusinya.</h1><p>17 panduan langkah demi langkah untuk masalah Windows, hardware, dan jaringan.</p><input id="cari" type="search" placeholder="Cari masalah, misalnya: layar hitam" aria-label="Cari masalah"></div></header>
+<main class="wrap" id="solusi">
+<div class="filter"><button class="on" data-c="semua">Semua</button><button data-c="hardware">Hardware</button><button data-c="software">Software</button><button data-c="jaringan">Jaringan</button></div>
+<div class="grid">
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🐢</span><span><b>Komputer lemot</b><small>Software</small></span></summary><ol><li>Restart komputer.</li><li>Buka Task Manager (Ctrl+Shift+Esc), lihat aplikasi yang memakan banyak CPU atau Memory.</li><li>Matikan aplikasi yang tidak perlu di tab Startup apps.</li><li>Sisakan ruang kosong di drive C: lewat Settings > System > Storage.</li></ol></details>
+<details class="card" data-c="jaringan"><summary><span class="ic" aria-hidden="true">🌐</span><span><b>Tidak bisa konek internet</b><small>Jaringan</small></span></summary><ol><li>Pastikan Wi-Fi aktif dan mode pesawat mati.</li><li>Restart modem/router, tunggu 1-2 menit.</li><li>Coba perangkat lain di jaringan yang sama. Kalau sama-sama gagal, hubungi penyedia internet.</li><li>Jalankan troubleshooter jaringan dari Settings.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🔇</span><span><b>Tidak ada suara</b><small>Hardware</small></span></summary><ol><li>Cek volume dan pastikan tidak di-mute.</li><li>Pilih perangkat output yang benar lewat ikon speaker.</li><li>Cabut lalu pasang lagi headset atau speaker.</li><li>Update atau pasang ulang driver audio di Device Manager.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">⏻</span><span><b>Komputer tidak mau menyala</b><small>Hardware</small></span></summary><ol><li>Cek kabel power dan stopkontak.</li><li>Laptop: isi daya minimal 30 menit, lalu coba lagi.</li><li>Lepas semua perangkat USB, lalu nyalakan.</li><li>Kalau ada bau gosong atau baterai menggembung, jangan dinyalakan. Bawa ke teknisi.</li></ol></details>
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🟦</span><span><b>Muncul layar biru (BSOD)</b><small>Software</small></span></summary><ol><li>Catat kode error yang tampil.</li><li>Restart, lalu jalankan Windows Update.</li><li>Lepas perangkat atau hapus program yang baru dipasang.</li><li>Kalau sering berulang, amankan data penting dan bawa ke teknisi.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🖨️</span><span><b>Printer tidak mau mencetak</b><small>Hardware</small></span></summary><ol><li>Pastikan printer menyala dan kabel atau Wi-Fi tersambung.</li><li>Cek kertas dan tinta.</li><li>Hapus antrean cetak yang macet, lalu restart printer dan komputer.</li><li>Pasang ulang driver dari situs resmi merek printer.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🔌</span><span><b>PSU (power supply) mati</b><small>Hardware</small></span></summary><ol><li>Gejala: tidak ada lampu, kipas, atau suara sama sekali.</li><li>Cek stopkontak, kabel power, dan saklar di belakang PSU.</li><li>Coba kabel power dan stopkontak lain.</li><li>Jangan membuka kotak PSU karena bisa menyetrum. Minta teknisi mengetes atau menggantinya.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🖥️</span><span><b>Menyala tapi layar hitam</b><small>Hardware</small></span></summary><ol><li>Pastikan monitor menyala dan kabel HDMI/VGA terpasang erat.</li><li>Coba monitor atau kabel lain.</li><li>PC: matikan, cabut listrik, lalu pasang ulang RAM.</li><li>Kalau ada bunyi beep, catat polanya dan cocokkan dengan buku panduan motherboard.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🧠</span><span><b>RAM bermasalah</b><small>Hardware</small></span></summary><ol><li>Gejala: sering restart, layar biru, atau bunyi beep.</li><li>Jalankan Windows Memory Diagnostic.</li><li>PC: matikan dan cabut listrik, lalu pasang keping RAM satu per satu untuk mencari yang rusak.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">💾</span><span><b>Hardisk atau SSD tidak terbaca</b><small>Hardware</small></span></summary><ol><li>Gejala: muncul No bootable device, file rusak, atau bunyi klik dari hardisk.</li><li>Segera cadangkan data penting kalau masih bisa dibuka.</li><li>Cek apakah drive terdeteksi di BIOS.</li><li>Kalau hardisk berbunyi klik, matikan dan bawa ke ahli pemulihan data.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">🌡️</span><span><b>Komputer panas dan mati sendiri</b><small>Hardware</small></span></summary><ol><li>Pastikan kipas berputar dan lubang udara tidak tertutup.</li><li>Bersihkan debu dalam keadaan mati dan listrik dicabut.</li><li>Jangan pakai laptop di atas kasur atau bantal.</li><li>Kalau masih panas, minta teknisi mengganti thermal paste.</li></ol></details>
+<details class="card" data-c="hardware"><summary><span class="ic" aria-hidden="true">⌨️</span><span><b>Keyboard, mouse, atau USB mati</b><small>Hardware</small></span></summary><ol><li>Pindahkan ke port USB lain.</li><li>Coba perangkat itu di komputer lain.</li><li>Nirkabel: ganti atau isi ulang baterai.</li><li>Update driver lewat Device Manager.</li></ol></details>
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🔄</span><span><b>Windows Update gagal</b><small>Software</small></span></summary><ol><li>Restart komputer, lalu coba update lagi.</li><li>Pastikan drive C: punya cukup ruang kosong.</li><li>Jalankan troubleshooter Windows Update dari Settings.</li><li>Catat kode error dan cari di situs bantuan Microsoft.</li></ol></details>
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🛡️</span><span><b>Komputer kena virus atau iklan muncul terus</b><small>Software</small></span></summary><ol><li>Putuskan internet sementara.</li><li>Jalankan Full scan di Windows Security.</li><li>Hapus aplikasi dan ekstensi browser yang tidak dikenal.</li><li>Dari perangkat lain yang aman, ganti kata sandi akun penting.</li></ol></details>
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🪟</span><span><b>Aplikasi tidak bisa dibuka atau Not Responding</b><small>Software</small></span></summary><ol><li>Tutup lewat Task Manager, lalu buka lagi.</li><li>Restart komputer.</li><li>Update aplikasinya.</li><li>Kalau masih gagal, hapus lalu pasang ulang dari sumber resmi.</li></ol></details>
+<details class="card" data-c="software"><summary><span class="ic" aria-hidden="true">🗄️</span><span><b>Penyimpanan C: penuh</b><small>Software</small></span></summary><ol><li>Buka Settings > System > Storage.</li><li>Kosongkan Recycle Bin dan hapus file sementara.</li><li>Uninstall aplikasi yang tidak dipakai.</li><li>Pindahkan foto dan video ke drive lain.</li></ol></details>
+<details class="card" data-c="jaringan"><summary><span class="ic" aria-hidden="true">📶</span><span><b>Bluetooth tidak bisa tersambung</b><small>Jaringan</small></span></summary><ol><li>Matikan lalu nyalakan lagi Bluetooth.</li><li>Pastikan perangkat terisi daya dan dalam mode pairing.</li><li>Hapus perangkat dari daftar, lalu pasangkan ulang.</li><li>Update driver Bluetooth di Device Manager.</li></ol></details>
+</div>
 <p id="kosong" hidden>Masalah belum ada di daftar.</p>
+<section class="tips" id="tips"><h2>Tips mencegah masalah</h2><ul><li>Cadangkan data penting secara rutin.</li><li>Pasang pembaruan Windows.</li><li>Bersihkan debu secara berkala dalam keadaan listrik dicabut.</li><li>Pasang aplikasi hanya dari sumber resmi.</li></ul></section>
 </main>
 <footer>Masih bermasalah? Hubungi teknisi terpercaya.</footer>
 <script>
-const d=[...document.querySelectorAll('details')];
-document.getElementById('cari').oninput=e=>{
-  const q=e.target.value.toLowerCase();
-  d.forEach(x=>x.hidden=!x.textContent.toLowerCase().includes(q));
-  document.getElementById('kosong').hidden=d.some(x=>!x.hidden);
-};
-</script>
-</body>
-</html>
+const cards=[...document.querySelectorAll('.card')],q=document.getElementById('cari'),btn=[...document.querySelectorAll('.filter button')];
+let c='semua';
+function f(){const k=q.value.toLowerCase();cards.forEach(x=>x.hidden=!((c==='semua'||x.dataset.c===c)&&x.textContent.toLowerCase().includes(k)));document.getElementById('kosong').hidden=cards.some(x=>!x.hidden)}
+q.oninput=f;
+btn.forEach(b=>b.onclick=()=>{c=b.dataset.c;btn.forEach(x=>x.classList.toggle('on',x===b));f()});
+</script></body></html>
